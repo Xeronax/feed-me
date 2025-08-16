@@ -1,0 +1,9 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FedMe\Assemblies\FedMe.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FedMe\Assemblies\FedMe.pdb
+C:\Users\tauru\Documents\Modding\RimWorld\FeedMe\FedMe\obj\Debug\FeedMe.csproj.AssemblyReference.cache
+C:\Users\tauru\Documents\Modding\RimWorld\FeedMe\FedMe\obj\Debug\FeedMe.csproj.CoreCompileInputs.cache
+C:\Users\tauru\Documents\Modding\RimWorld\FeedMe\FedMe\obj\Debug\FeedMe.csproj.Up2Date
+C:\Users\tauru\Documents\Modding\RimWorld\FeedMe\FedMe\obj\Debug\FedMe.dll
+C:\Users\tauru\Documents\Modding\RimWorld\FeedMe\FedMe\obj\Debug\FedMe.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FeedMe\Assemblies\FedMe.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\FeedMe\Assemblies\FedMe.pdb
